@@ -18,7 +18,7 @@ This tutorial will explain the steps of creating a custom icon and adding it to 
 > Decide which approach to use to add an icon for your entity.
 ### [Model-based Rendering](https://github.com/babybluetit/Xaeros-Minimap-Modded-Support/wiki/Model-based-Rendering)
 > Learn how to use the model-based rendering system, with examples.
-### [Sprites]()
+### [Sprites](https://github.com/babybluetit/Xaeros-Minimap-Modded-Support/wiki/Sprites)
 > Learn how to use the sprite system, with examples.
 ### [Troubleshooting]()
 > Common issues you may encounter while making your own icon and how to fix them.
