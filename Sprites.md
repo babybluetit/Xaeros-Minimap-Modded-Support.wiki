@@ -20,6 +20,7 @@ A breakdown of each property and their usage is as follows:
 * Default: `xaero.common.minimap.render.radar.EntityIconDefinitions.buildVariantIdString`
 * Specifies a method for generating a variant id for an entity. In most cases the default method provided by the Minimap mod is sufficient, but you may write your own if you wish. See the note at the end of this section for more on the variant id builder method.
 
+> Tip: You can view entity variant ids by setting `debugEntityVariantIds` in the minimap config to `true`. This will print the ids of any entity you encounter to the chat.
 
 <h4> variants </h4>
 
