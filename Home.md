@@ -16,7 +16,7 @@ This tutorial will explain the steps of creating a custom icon and adding it to 
 > An overview of how to organise your resource pack, and naming conventions for mod subdirectories & config files.
 ### [Model-based Rendering vs Sprites](https://github.com/babybluetit/Xaeros-Minimap-Modded-Support/wiki/Model-based-Rendering-vs-Sprites)
 > Decide which approach to use to add an icon for your entity.
-### [Model-based Rendering]()
+### [Model-based Rendering](https://github.com/babybluetit/Xaeros-Minimap-Modded-Support/wiki/Model-based-Rendering)
 > Learn how to use the model-based rendering system, with examples.
 ### [Sprites]()
 > Learn how to use the sprite system, with examples.
