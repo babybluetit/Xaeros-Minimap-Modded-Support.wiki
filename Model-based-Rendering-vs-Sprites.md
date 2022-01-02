@@ -40,7 +40,7 @@ public class ModelElephant extends AdvancedEntityModel<EntityElephant> {
 
     ...
 ```
-In this case the elephant's model is made up of `AdvancedModelBox` parts which are not supplied by vanilla Minecraft (in this case they come from the [Citadel](https://www.curseforge.com/minecraft/mc-mods/citadel) library). So in this case we would **not** be able to use the model rendering system.
+In this case the elephant's model is made up of `AdvancedModelBox` parts, which are not supplied by vanilla Minecraft (in this case they come from the [Citadel](https://www.curseforge.com/minecraft/mc-mods/citadel) library). So in this case we would **not** be able to use the model rendering system.
 
 ### When can I use sprites?
 The good thing about sprites is we can use them for _any_ entity we like! So even if a mob uses a custom rendering system, we can still create an icon for it.
