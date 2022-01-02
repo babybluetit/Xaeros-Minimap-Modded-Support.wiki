@@ -33,7 +33,7 @@ A breakdown of each property and their usage is as follows:
 * As seen on the model-based rendering [page](https://github.com/babybluetit/Xaeros-Minimap-Modded-Support/wiki/Model-based-Rendering) you can specify a model as the source of an icon.
 * Here we will see how to specify an image file to use instead.
 
-`SPRITE_TYPE:SPRITE_LOCATION`
+General format: `SPRITE_TYPE:SPRITE_LOCATION`
 
 <h4> Sprite type </h4>
 
