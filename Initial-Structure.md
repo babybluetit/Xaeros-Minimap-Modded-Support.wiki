@@ -39,7 +39,7 @@ This config file would correspond to ```example_mod:example_entity``` in game.
 
 <h4> Example </h4>
 
-Let's see how we would create a config file for the yeti mob from Danny's Expansion. In Minecraft we can press the <kbd>F3</kbd> hotkey to bring up the debug screen. If we look at the yeti, the debug screen tells us both the ```MOD ID``` and the ```ENTITY ID```.
+Let's see how we would create a config file for the yeti mob from Creatures and Beasts. In Minecraft we can press the <kbd>F3</kbd> hotkey to bring up the debug screen. If we look at the yeti, the debug screen tells us both the ```MOD ID``` and the ```ENTITY ID```.
 
 ![Imgur](https://i.imgur.com/AjtDwSC.png)
 * ```MOD ID``` = ```cnb```
