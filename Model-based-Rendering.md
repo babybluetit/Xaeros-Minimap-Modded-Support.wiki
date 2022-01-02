@@ -109,6 +109,6 @@ A breakdown of each property and their usage is as follows:
 * Default: `true`
 * Specifies whether the minimap should render multiple layers of the model. Layers are typically used for clothing like hats or glow effects.
 
-> For a more complete description of each field and its accepted values, please see the `/assets/xaerominimap/entity/icon/definition/example_mod/example_entity.json` file that comes packaged with the minimap mod. 
+> Note: For a more complete description of each field and its accepted values, please see the `/assets/xaerominimap/entity/icon/definition/example_mod/example_entity.json` file that comes packaged with the minimap mod. 
 
 ## Examples
