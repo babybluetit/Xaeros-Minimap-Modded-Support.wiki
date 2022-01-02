@@ -4,7 +4,6 @@
 > Additional thanks go to all those involved in the development of the mods used for the examples in this tutorial. Links to the mod pages are listed below.
 > * [Danny's Expansion](https://www.curseforge.com/minecraft/mc-mods/beta-dannys-expansion)
 > * [Straw Golem Reborn](https://www.curseforge.com/minecraft/mc-mods/strawgolem-reborn)
-> * [Wilds](https://www.curseforge.com/minecraft/mc-mods/wilds)
 
 Curious as to how you can add minimap support for a specific entity, or want to override the appearance of an icon? You’re in the right place!
 
