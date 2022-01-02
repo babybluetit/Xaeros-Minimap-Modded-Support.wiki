@@ -1,4 +1,3 @@
-## Setup
 Before we get started, you should make sure you have access to the following:
 
 <h4> 1. Minecraft with Xaero's Minimap (Forge or Fabric) installed </h4>
