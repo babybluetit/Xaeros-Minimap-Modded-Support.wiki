@@ -10,7 +10,7 @@ Curious as to how you can add minimap support for a specific entity, or want to 
 
 This tutorial will explain the steps of creating a custom icon and adding it to the in-game minimap. To make it as accessible as possible I cover fundamental aspects such as setting up a resourcepack and editing images. Experienced users should feel free to skip over these areas if they are already familiar with them.
 
-### [Setup]()
+### [Setup](https://github.com/babybluetit/Xaeros-Minimap-Modded-Support/wiki/Setup)
 > Ensure you have the correct tools to help create your icons.
 ### [Initial Structure]()
 > An overview of how to organise your resource pack, and naming conventions for mod subdirectories & config files.
