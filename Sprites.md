@@ -61,3 +61,46 @@ sprites/
 ```
 
 ## Examples
+
+### Test Dummy _from_ Danny's Expansion
+
+<h4> Setup mod directory and config file </h4>
+
+We get the `MOD ID` and `ENTITY ID` from the debug screen (see the [naming conventions](https://github.com/babybluetit/Xaeros-Minimap-Modded-Support/wiki/Initial-Structure#naming-conventions)). These are `dannys_expansion` and `test_dummy` respectively. Therefore, the contents of the definitions directory will look like this:
+```
+definitions/
+├─ dannys_expansion/
+│  ├─ test_dummy.json
+```
+
+<h4> Create image sprite </h4>
+
+Now we create a sprite to use as the default icon. I'm using [GIMP](https://www.gimp.org/downloads/) for this guide but you can feel free to use whatever image editor you like. If you are already comfortable with creating/editing your own images you can skip to the end of this example.
+
+I've opened the texture file used for the Test Dummy and selected the area I want to use as the icon (in this case the head). Hit <kbd>Ctrl</kbd>+<kbd>c</kbd> to add this to your clipboard.
+
+![](https://i.imgur.com/uhOLJip.png)
+
+Next create a blank image that we can paste our selected area to. Selecting `File>New...` will bring up a box with some options. I have set the image dimensions to be `64px` by `64px` and 'Fill with' set to `transparency`. Select `OK` to create the image.
+
+![](https://i.imgur.com/VNSvM9x.png)
+
+Hit <kbd>Ctrl</kbd> + <kbd>v</kbd> to paste your selection into the new image. Then I am going to double the size of the selection by pressing <kbd>Shift</kbd> + <kbd>s</kbd> and setting the new dimensions to `16px` by `16px`. Make sure you have interpolation set to `none` or GIMP will blend some pixels for you. We have scaled the image so that it is the correct size relative to other icons on the minimap.
+
+![](https://i.imgur.com/sBCOFox.png)
+
+When you have done this place the head in the centre of your image and export (<kbd>Ctrl</kbd> + <kbd>e</kbd>) the image to your sprites directory. I have named my sprite `test_dummy.png`.
+
+![](https://i.imgur.com/XoqPxtA.png)
+
+All that's left to do now is fill out the config file!
+```
+{
+    "variants" : {
+        "default" : "outlined_sprite:test_dummy.png"
+    }
+}
+```
+As there is only one variant I have used `test_dummy.png` as the default icon for all `test_dummy` entities. After you've reloaded the resource pack (<kbd>F3</kbd> + <kbd>t</kbd>) you'll see the new icon in the minimap!
+
+![](https://i.imgur.com/kjrongZ.png)
