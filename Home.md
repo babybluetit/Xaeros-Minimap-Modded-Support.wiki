@@ -12,7 +12,7 @@ This tutorial will explain the steps of creating a custom icon and adding it to 
 
 ### [Setup](https://github.com/babybluetit/Xaeros-Minimap-Modded-Support/wiki/Setup)
 > Ensure you have the correct tools to help create your icons.
-### [Initial Structure]()
+### [Initial Structure](https://github.com/babybluetit/Xaeros-Minimap-Modded-Support/wiki/Initial-Structure)
 > An overview of how to organise your resource pack, and naming conventions for mod subdirectories & config files.
 ### [Model-based Rendering vs Sprites]()
 > Decide which approach to use to add an icon for your entity.
