@@ -102,7 +102,7 @@ A breakdown of each property and their usage is as follows:
 <h5> modelPartsRotationReset </h5>
 
 * Default: `true`
-* Specifies whether the rotation of all model parts should be set to `0`. Usually this is desirable, but in some cases, e.g. Piglin ears, we want parts of the model to stay rotated.
+* Specifies whether the rotation of all model parts should be set to `0`. Usually this is desirable, but in some cases we want parts of the model to stay rotated.
 
 <h5> layersAllowed </h5>
 
