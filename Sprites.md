@@ -61,6 +61,10 @@ sprites/
 ├─ orange.png
 ```
 
+
+***
+
+
 ## Examples
 
 ### Test Dummy _from_ Danny's Expansion
@@ -105,3 +109,41 @@ All that's left to do now is fill out the config file!
 As there is only one variant I have used `test_dummy.png` as the default icon for all `test_dummy` entities. After you've reloaded the resource pack (<kbd>F3</kbd> + <kbd>t</kbd>) you'll see the new icon in the minimap!
 
 ![](https://i.imgur.com/kjrongZ.png)
+
+
+***
+
+
+### Straw Golem _from_ Straw Golem Reborn
+
+<h4> Setup mod directory and config file </h4>
+
+As before, we retrieve the `MOD ID` (`strawgolem`) and `ENTITY ID` (`straw_golem`) and create the config file in `definitions/strawgolem/straw_golem.json`. However, in this case the straw golem entity actually has several possible variants! We can see the identifiers for a few of these being displayed in the chat:
+
+![](https://i.imgur.com/R1oZMXH.png)
+
+If we want to support all the variants, we could make a sprite for each one. I usually start by opening the 'original' texture for the entity and work out which areas should make up the icon. All the variants use the same model, which means that the area you extract to create the icon will be the same across all textures. Here we have identified the face and 'hair' parts:
+
+![](https://i.imgur.com/HaBV7Hw.png)
+
+The tedious part is repeating this for every single texture! Once this is done, we can complete the config file. To keep my sprites organised, I have placed them all in a subdirectory called `strawgolem`. Remember that we place the variant ids on the left of the `:`, and the corresponding sprite to use on the right. The variant ids are the messages we saw printed in the chat earlier.
+
+```
+{
+  "variants": {
+    "strawgolem:textures/entity/igalaxy.png": "outlined_sprite:strawgolem/igalaxy.png",
+    "strawgolem:textures/entity/mr_chocolate.png": "outlined_sprite:strawgolem/mr_chocolate.png",
+    "strawgolem:textures/entity/shockmicro.png": "outlined_sprite:strawgolem/shockmicro.png",
+    "strawgolem:textures/entity/winter_golem.png": "outlined_sprite:strawgolem/winter_golem.png",
+    "strawgolem:textures/entity/dying_golem.png": "outlined_sprite:strawgolem/dying_golem.png",
+    "strawgolem:textures/entity/old_golem.png": "outlined_sprite:strawgolem/old_golem.png",
+    "default": "outlined_sprite:strawgolem/golem.png"
+  }
+}
+```
+
+Reload the pack (<kbd>F3</kbd> + <kbd>t</kbd>) and you will see each variant has their own unique icon!
+
+![](https://i.imgur.com/DMg5OUJ.png)
+
+> If you want to see a _slightly_ excessive example of supporting lots of variants, check out [fire_dragon.json](https://github.com/babybluetit/Xaeros-Minimap-Modded-Support/blob/1.16.5/assets/xaerominimap/entity/icon/definition/iceandfire/fire_dragon.json) for the Ice and Fire: Dragons mod!
