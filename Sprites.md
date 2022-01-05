@@ -122,6 +122,8 @@ As before, we retrieve the `MOD ID` (`strawgolem`) and `ENTITY ID` (`straw_golem
 
 ![](https://i.imgur.com/R1oZMXH.png)
 
+<h4> Create image sprites </h4>
+
 If we want to support all the variants, we could make a sprite for each one. I usually start by opening the 'original' texture for the entity and work out which areas should make up the icon. All the variants use the same model, which means that the area you extract to create the icon will be the same across all textures. Here we have identified the face and 'hair' parts:
 
 ![](https://i.imgur.com/HaBV7Hw.png)
